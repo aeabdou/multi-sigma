@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use Multi Sigma, please cite the paper below."
+title: "multi-sigma"
+abstract: "Python implementation of Multi Sigma, a multiple imputation method for continuous variables that preserves subgroup variance."
+authors:
+  - family-names: "Abdou"
+    given-names: "Ahmed E."
+repository-code: "https://github.com/aeabdou/multi-sigma"
+license: MIT
+version: "1.0"
+date-released: "2026-11-29"
+keywords:
+  - multiple imputation
+  - missing data
+  - subgroup variance
+preferred-citation:
+  type: article
+  title: "Multi Sigma: Multiple Imputation for Preserving Subgroup Variance"
+  authors:
+    - family-names: "Abdou"
+      given-names: "Ahmed E."
+  year: 2026
+  status: preprint
+  notes: "Working paper"
