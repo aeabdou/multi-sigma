@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-sigma"
+version = "1.0"
+description = "Multi Sigma, multiple imputation for preserving subgroup variance"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Ahmed E. Abdou" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "tensorflow>=2.16",
+]
+keywords = ["multiple imputation", "missing data", "subgroup variance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/aeabdou/multi-sigma"
+
+[tool.setuptools]
+py-modules = ["multi_sigma"]
